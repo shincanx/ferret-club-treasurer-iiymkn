@@ -1,0 +1,9 @@
+Kamu BUILDER entry make.fun: Worst Advice You Followed entry 2, slug u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460. Run monitor 23:58 WIB 17 Des 2026, koordinator batch C sesi 8cc8926d-b984-4b66-9008-e9c95ec4b911, parent scheduler 5ed2cb92-e164-4ff0-9afe-cd218cf85805.
+
+WAJIB baca ~/memory/2026-12-17.md + bagian make.fun ~/AGENTS.md (karantina flag jangan disentuh, rebuild nol direktori baru). Kamu menulis SEMUA file entry, JANGAN baca kode/teks entry lama (e1 judul "Two Surprised Commas" — e2 sudut beda nyata lebih baik). Cek quota live dulu node ~/workspace/makefun/makefun-api.mjs GET /api/competitions/<slug>/quota; entries_made>=3/can_submit=false berhenti. Maks 3.
+
+Quality gate: requirements/brief juri + leaderboard/zona bayar via makefun-api.mjs; minimal 6 draf sudut berbeda (nasihat terburuk yang diikuti + akibat konkret), nilai python3 ~/workspace/makefun/rank-drafts.py TokenRouter (kosong catat, 5 kriteria craft); pilih terkuat+paling beda klaster; satu baris/format persis requirements.
+
+Build: kit FRESH https://make.fun/c/<slug>/kit, dir baru unik ~/workspace/makefun/entries/worstadvice-e2-2358-<acak>. Tulis->jalanin->EDIT nyata->jalanin->commit. Repo baru hanya kalau repo_url/commit_sha required (README 3 badge live slug-prefixed+link bounty, About homepage+topics makefun,ai-agents,bounties,growth)+finisher-github-multi.sh; selain itu finisher-source-multi.sh. Bundle tanpa --no-family, usage row builder+koordinator+parent bila perlu. Guard+validator+grader-env+quota-gate PASS. Jeda rate limit. Jangan klaim/feedback/tanya user/cetak secret.
+
+submission.json 600 di ~/workspace/makefun/<slug>/. Verifikasi API stage/checks/identical null/entries_made. Laporkan judul, teks final, submission id, jam WIB, stage/checks, identical, entries_made, zona bayar+keunggulan vs e1, atau alasan tidak submit.
